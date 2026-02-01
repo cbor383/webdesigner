@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Web Designer | Desarrollo Web</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, Helvetica, sans-serif;
+            background-color: #f4f4f4;
+            color: #333;
+        }
+
+        /* HEADER / BANNER */
+        header {
+            background-image: url("https://images.unsplash.com/photo-1518770660439-4636190af475");
+            background-size: cover;
+            background-position: center;
+            height: 300px;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            text-align: center;
+        }
+
+        header h1 {
+            font-size: 48px;
+            margin: 0;
+            text-shadow: 2px 2px 5px #000;
+        }
+
+        header p {
+            font-size: 20px;
+            text-shadow: 1px 1px 3px #000;
+        }
+
+        /* MENU */
+        nav {
+            background-color: #1e1e1e;
+        }
+
+        nav ul {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+        }
+
+        nav ul li {
+            margin: 0;
+        }
+
+        nav ul li a {
+            display: block;
+            padding: 15px 25px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            background-color: #00aaff;
+        }
+
+        /* SECCIONES */
+        section {
+            padding: 40px;
+            max-width: 1100px;
+            margin: auto;
+        }
+
+        h2 {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #00aaff;
+        }
+
+        /* SERVICIOS */
+        .servicios {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .servicio {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .servicio img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+
+        .servicio h3 {
+            margin: 15px 0 10px;
+        }
+
+        .servicio p {
+            padding: 0 15px 20px;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #1e1e1e;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Web Designer</h1>
+        <p>Diseño y Desarrollo Profesional de Páginas Web</p>
+    </header>
+
+    <nav>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+
+    <section id="servicios">
+        <h2>Nuestros Servicios</h2>
+
+        <div class="servicios">
+            <div class="servicio">
+                <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085" alt="Desarrollo Web">
+                <h3>Desarrollo Web</h3>
+                <p>Creación de sitios web modernos, rápidos y optimizados para todo tipo de dispositivos.</p>
+            </div>
+
+            <div class="servicio">
+                <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c" alt="Diseño Web">
+                <h3>Diseño Web</h3>
+                <p>Diseños atractivos, profesionales y enfocados en la experiencia del usuario.</p>
+            </div>
+
+            <div class="servicio">
+                <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f" alt="Aplicaciones Web">
+                <h3>Aplicaciones Web</h3>
+                <p>Desarrollo de aplicaciones web funcionales y escalables para tu negocio.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="nosotros">
+        <h2>Sobre Nosotros</h2>
+        <p style="text-align:center;">
+            Somos especialistas en desarrollo web, ayudamos a empresas y emprendedores
+            a tener presencia profesional en internet con tecnología moderna y segura.
+        </p>
+    </section>
+
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <p style="text-align:center;">
+            📧 webdesigner642@gmail.com <br>
+            📞 +57 3247505801
+        </p>
+    </section>
+
+    <footer>
+        <p>© 2026 Web Designer - Todos los derechos reservados</p>
+    </footer>
+
+</body>
+</html>
